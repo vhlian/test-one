@@ -1,0 +1,27 @@
+@charset "UTF-8";
+body {
+    background-color: #F5EAE1;
+}
+.bg-brand-bue {
+    background-color: #3F80F4;
+}
+.hero-image-round {
+    border-radius: 20px;
+}
+.hero-headline {
+    color: black;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 6.125rem;
+}
+.bg-brand-beige {
+    background-color: #F5EAE1;
+}
+.text-brand-orange {
+    color: #F99C1C;
+}
+.text-brand-blue {
+    color: #3F80F4;
+}
